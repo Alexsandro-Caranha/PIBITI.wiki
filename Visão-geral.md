@@ -1,4 +1,4 @@
-
+# Escopo do projeto
 ​## Escopo Geral do Projeto
 
 ​Este projeto propõe o desenvolvimento de um **robô radiocontrolado (RC) equipado com sensores para o monitoramento em tempo real de gases nocivos em ambientes industriais**, como os setores petroquímico, metalúrgico e farmacêutico. O objetivo principal é aumentar a segurança dos trabalhadores e aprimorar a detecção e controle da qualidade do ar, fornecendo um sistema de monitoramento mais eficiente e abrangente em comparação com os sensores fixos tradicionais. 
